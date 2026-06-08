@@ -50,19 +50,6 @@ export const services = [
 
 export const projects = [
   {
-    id: "vulnerability-alert",
-    title: "Vulnerability Alert System",
-    subtitle: "Cybersecurity Monitoring",
-    description:
-      "Cybersecurity monitoring platform that aggregates and tracks 100+ CVEs daily from 5+ threat intelligence sources including NVD, Adobe, and Microsoft Security. Features a Scrapy-based pipeline processing 500+ vulnerability records per crawl, MongoDB storage, and SMTP-powered real-time email alerts when critical CVEs are detected.",
-    tech: ["Scrapy", "Flask", "MongoDB", "Firebase", "SMTP"],
-    date: "Nov 2024 – Dec 2024",
-    status: "Video",
-    color: "#EF4444",
-    url: "https://drive.google.com/file/d/1E4rIz5GwFRaI7ZOCGtmyatL-XoAs-E8a/view",
-    image: qubitImg,
-  },
-  {
     id: "nptelize",
     title: "NPTELIZE",
     subtitle: "Certificate Validation Platform",
@@ -88,18 +75,18 @@ export const projects = [
     url: "https://food-ordering-software.vercel.app/",
     image: eatImg,
   },
-  {
-    id: "facial-emotion",
-    title: "Facial Emotion Recognition",
-    subtitle: "ML-Powered Emotion Detection",
+   {
+    id: "vulnerability-alert",
+    title: "Vulnerability Alert System",
+    subtitle: "Cybersecurity Monitoring",
     description:
-      "EfficientNetB2-based emotion recognition model trained on the FER2013 dataset using transfer learning, data augmentation, and class balancing techniques. Includes a Flask web app with OpenCV-powered face detection for real-time emotion classification across seven emotion categories.",
-    tech: ["Python", "Flask", "TensorFlow", "OpenCV", "NumPy"],
-    date: "Jan 2026 – Mar 2026",
-    status: "Code",
-    color: "#8B5CF6",
-    url: "https://github.com/TechSubham/face-emotion-recognition",
-    image: faceImg,
+      "Cybersecurity monitoring platform that aggregates and tracks 100+ CVEs daily from 5+ threat intelligence sources including NVD, Adobe, and Microsoft Security. Features a Scrapy-based pipeline processing 500+ vulnerability records per crawl, MongoDB storage, and SMTP-powered real-time email alerts when critical CVEs are detected.",
+    tech: ["Scrapy", "Flask", "MongoDB", "Firebase", "SMTP"],
+    date: "Nov 2024 – Dec 2024",
+    status: "Video",
+    color: "#EF4444",
+    url: "https://drive.google.com/file/d/1E4rIz5GwFRaI7ZOCGtmyatL-XoAs-E8a/view",
+    image: qubitImg,
   },
   {
     id: "shree-homes",
@@ -127,6 +114,19 @@ export const projects = [
     url: "https://www.nimblefeet.in/",
     image: nimblefeetImg,
   },
+  {
+    id: "facial-emotion",
+    title: "Facial Emotion Recognition",
+    subtitle: "ML-Powered Emotion Detection",
+    description:
+      "EfficientNetB2-based emotion recognition model trained on the FER2013 dataset using transfer learning, data augmentation, and class balancing techniques. Includes a Flask web app with OpenCV-powered face detection for real-time emotion classification across seven emotion categories.",
+    tech: ["Python", "Flask", "TensorFlow", "OpenCV", "NumPy"],
+    date: "Jan 2026 – Mar 2026",
+    status: "Code",
+    color: "#8B5CF6",
+    url: "https://github.com/TechSubham/face-emotion-recognition",
+    image: faceImg,
+  }
 ];
 
 export const openSource = {
