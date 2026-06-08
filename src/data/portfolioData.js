@@ -6,10 +6,10 @@ import homeImg from '../assets/home.png';
 import nimblefeetImg from '../assets/nimblefeet.png';
 
 export const personalInfo = {
-  name: "Subham",
+  name: "Shubham",
   lastName: "Chauhan",
   title: "Full-Stack Developer",
-  tagline: "Hello I'm Subham",
+  tagline: "Hello I'm Shubham Chauhan",
   bio: "Passionate Computer Science student at Netaji Subhas University of Technology, building scalable web applications and contributing to open-source projects. I specialize in React, Node.js, Python, and cloud-native technologies — crafting solutions that solve real problems.",
   email: "subhamchauhan523@gmail.com",
   phone: "+91-7253996982",
