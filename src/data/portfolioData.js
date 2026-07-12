@@ -4,6 +4,8 @@ import qubitImg from '../assets/qubit.png';
 import faceImg from '../assets/face.png';
 import homeImg from '../assets/home.png';
 import nimblefeetImg from '../assets/nimblefeet.png';
+import nsutLogo from '../assets/NSUT_logo.png';
+import SolarImg from '../assets/Solar.png';
 
 export const personalInfo = {
   name: "Shubham",
@@ -61,6 +63,19 @@ export const projects = [
     color: "#C9F31D",
     url: "https://avlokan.nsut.ac.in/",
     image: nptelImg,
+  },
+  {
+    id: "Solar Sync",
+    title: "Solar Sync",
+    subtitle: "Solar Flare Prediction System",
+    description:
+      "Developed an ISRO-aligned solar flare prediction system on Aditya-L1 satellite soft/hard X-ray time-series data, with a FastAPI + PyTorch backend delivering real-time nowcasting and forecasting. Designed and integrated a two-stage N-BEATS cascade classifier for B/C/M/X flare-class detection, then deployed CNN-based forecasting across 15/30/60-minute horizons, exposed via REST APIs to a typed Next.js dashboard with Recharts visualizations",
+    tech: ["Python", "FastAPI", "React", "TypeScript" ,"Recharts"],
+    date: "Jun 2026",
+    status: "Live",
+    color: "#ff8f33",
+    url: "https://isro-frontend-ruby.vercel.app/",
+    image: SolarImg,
   },
   {
     id: "easy-eats",
@@ -159,8 +174,23 @@ export const skills = {
   "Tools & Platforms": ["Git", "GitHub", "Vercel", "Netlify", "Render", "Firebase"],
 };
 
+export const experiences = [
+  {
+    role: "Software Developer",
+    company: "AVLOKAN",
+    location: "New Delhi",
+    period: "April 2026 - July 2026",
+    logo: nsutLogo,
+    bullets: [
+      "Architected and launched 2 production full-stack modules for the Avlokan platform under CSE faculty mentorship at NSUT, replacing manual workflows for live campus users.",
+      "Spearheaded a Scholarship Management System with role-based access control across 3 portal types automating an application workflow that previously ran on manual, paper-based processing and reducing review turnaround from days to minutes."
+    ]
+  }
+];
+
 export const navLinks = [
   { label: "Home", href: "#home" },
+  { label: "Experience", href: "#experience" },
   { label: "Projects", href: "#projects" },
   { label: "About", href: "#about" },
   { label: "Contact", href: "#contact" },
